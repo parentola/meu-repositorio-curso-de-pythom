@@ -48,7 +48,7 @@
 # else:
 #     print('vc não está na faixa da adolescencia')
 
-# chuva = True
+# chuva = False
 # if not chuva:
 #     print('sem chuva')
 # else:
